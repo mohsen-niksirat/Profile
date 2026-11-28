@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-28T07:59:10.091Z",
+  "generatedAt": "2026-11-28T20:15:42.106Z",
   "totals": {
     "stars": 137,
     "forks": 7,
     "repos": 50,
-    "followers": 56,
+    "followers": 54,
     "last30": 19
   },
   "bio": "CS grad (BSc + MSc) building practical web apps & tools. Languages, finance, and productivity — shipped with AI-assisted development",
@@ -49,7 +49,7 @@
       "stars": 9,
       "forks": 1,
       "language": "HTML",
-      "pushedAt": "2026-11-28T03:21:52Z",
+      "pushedAt": "2026-11-28T15:29:49Z",
       "description": "A web app to explore public Telegram channels"
     },
     "speakai-coach": {
@@ -161,13 +161,40 @@
   ],
   "timeline": [
     {
+      "repo": "Cinema",
+      "slug": null,
+      "tag": "Live",
+      "name": "Cinema",
+      "at": "2026-11-28T15:07:43Z",
+      "url": "https://mohsen-niksirat.github.io/Cinema/",
+      "body": "🎬 Cinema Sermovie — Movie browsing and discovery platform"
+    },
+    {
       "repo": "VPN-Finder",
       "slug": null,
       "tag": "Live",
       "name": "VPN-Finder",
-      "at": "2026-11-28T03:40:19Z",
+      "at": "2026-11-28T12:36:29Z",
       "url": "https://mohsen-niksirat.github.io/VPN-Finder/",
       "body": "Telegram Mini App + Bot that browses the PublicVPNList catalog (API v1) by country and protocol (VLESS, Shadowsocks, VMess, OpenVPN, Hysteria2, Trojan)."
+    },
+    {
+      "repo": "CineScore",
+      "slug": null,
+      "tag": "Live",
+      "name": "CineScore",
+      "at": "2026-11-28T09:17:50Z",
+      "url": "https://mohsen-niksirat.github.io/CineScore/",
+      "body": "🎬 CineScore — Movie rating and scoring system"
+    },
+    {
+      "repo": "Profile",
+      "slug": null,
+      "tag": "Live",
+      "name": "Profile",
+      "at": "2026-11-28T07:59:11Z",
+      "url": "https://mohsen-niksirat.github.io/Profile/",
+      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
     },
     {
       "repo": "News-Channel-Bot",
@@ -186,15 +213,6 @@
       "at": "2026-11-27T21:46:31Z",
       "url": "https://github.com/mohsen-niksirat/Biosphera/releases/tag/v3.1.0",
       "body": "## What's New in v3.1.0 - **Kin Recognition & Conspecific Bite-Inhibition:** 14-input -> [10] -> 4 brain with genetic kin-similarity sensing (inputs[13]) and friendly-fire inhibition enabling emergent schooling and pack-hunting. - **Immunity & Pathogen Waves:*"
-    },
-    {
-      "repo": "Profile",
-      "slug": null,
-      "tag": "Live",
-      "name": "Profile",
-      "at": "2026-11-27T21:26:07Z",
-      "url": "https://mohsen-niksirat.github.io/Profile/",
-      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
     },
     {
       "repo": "Biosphera",
@@ -222,15 +240,6 @@
       "at": "2026-11-27T15:09:57Z",
       "url": "https://mohsen-niksirat.github.io/api-key-manager/",
       "body": "A privacy-first, offline-first web application for managing your API keys across multiple providers. Built as a PWA (Progressive Web App) using plain HTML/CSS/JS - no server required, and all data stays locally in your browser."
-    },
-    {
-      "repo": "CineScore",
-      "slug": null,
-      "tag": "Live",
-      "name": "CineScore",
-      "at": "2026-11-27T10:00:49Z",
-      "url": "https://mohsen-niksirat.github.io/CineScore/",
-      "body": "🎬 CineScore — Movie rating and scoring system"
     },
     {
       "repo": "9router_TG_Bot",
@@ -267,15 +276,6 @@
       "at": "2026-11-23T18:13:57Z",
       "url": "https://github.com/mohsen-niksirat/Ravaan/releases/tag/v3.1.0",
       "body": "# Ravaan (روان) v3.1.0\r \r ---\r"
-    },
-    {
-      "repo": "Cinema",
-      "slug": null,
-      "tag": "Live",
-      "name": "Cinema",
-      "at": "2026-11-22T14:11:20Z",
-      "url": "https://mohsen-niksirat.github.io/Cinema/",
-      "body": "🎬 Cinema Sermovie — Movie browsing and discovery platform"
     },
     {
       "repo": "Repodest-Extension",
