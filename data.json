@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-28T20:15:42.106Z",
+  "generatedAt": "2026-11-29T07:39:30.075Z",
   "totals": {
     "stars": 137,
     "forks": 7,
-    "repos": 50,
+    "repos": 51,
     "followers": 54,
     "last30": 19
   },
@@ -49,7 +49,7 @@
       "stars": 9,
       "forks": 1,
       "language": "HTML",
-      "pushedAt": "2026-11-28T15:29:49Z",
+      "pushedAt": "2026-11-29T07:23:50Z",
       "description": "A web app to explore public Telegram channels"
     },
     "speakai-coach": {
@@ -157,9 +157,49 @@
     {
       "m": "2026-11-28",
       "v": 137
+    },
+    {
+      "m": "2026-11-29",
+      "v": 137
     }
   ],
   "timeline": [
+    {
+      "repo": "VPN-Finder",
+      "slug": null,
+      "tag": "Live",
+      "name": "VPN-Finder",
+      "at": "2026-11-29T01:46:17Z",
+      "url": "https://mohsen-niksirat.github.io/VPN-Finder/",
+      "body": "Telegram Mini App + Bot that browses the PublicVPNList catalog (API v1) by country and protocol (VLESS, Shadowsocks, VMess, OpenVPN, Hysteria2, Trojan)."
+    },
+    {
+      "repo": "9router-android",
+      "slug": null,
+      "tag": "v1.0.10",
+      "name": "9Router Android v1.0.10",
+      "at": "2026-11-28T22:06:33Z",
+      "url": "https://github.com/mohsen-niksirat/9router-android/releases/tag/v1.0.10",
+      "body": "## 9Router Android v1.0.10 (Signed Release APK) Signed Android release APK (`versionName` `1.0.10`, `versionCode` `6`). ### Added"
+    },
+    {
+      "repo": "9router-android",
+      "slug": null,
+      "tag": "v1.0.9",
+      "name": "9Router Android v1.0.9",
+      "at": "2026-11-28T21:39:27Z",
+      "url": "https://github.com/mohsen-niksirat/9router-android/releases/tag/v1.0.9",
+      "body": "## 9Router Android v1.0.9 (Signed Release APK) Signed Android release APK (`versionName` `1.0.9`, `versionCode` `4`). ### Added"
+    },
+    {
+      "repo": "Profile",
+      "slug": null,
+      "tag": "Live",
+      "name": "Profile",
+      "at": "2026-11-28T20:15:43Z",
+      "url": "https://mohsen-niksirat.github.io/Profile/",
+      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
+    },
     {
       "repo": "Cinema",
       "slug": null,
@@ -170,15 +210,6 @@
       "body": "🎬 Cinema Sermovie — Movie browsing and discovery platform"
     },
     {
-      "repo": "VPN-Finder",
-      "slug": null,
-      "tag": "Live",
-      "name": "VPN-Finder",
-      "at": "2026-11-28T12:36:29Z",
-      "url": "https://mohsen-niksirat.github.io/VPN-Finder/",
-      "body": "Telegram Mini App + Bot that browses the PublicVPNList catalog (API v1) by country and protocol (VLESS, Shadowsocks, VMess, OpenVPN, Hysteria2, Trojan)."
-    },
-    {
       "repo": "CineScore",
       "slug": null,
       "tag": "Live",
@@ -186,15 +217,6 @@
       "at": "2026-11-28T09:17:50Z",
       "url": "https://mohsen-niksirat.github.io/CineScore/",
       "body": "🎬 CineScore — Movie rating and scoring system"
-    },
-    {
-      "repo": "Profile",
-      "slug": null,
-      "tag": "Live",
-      "name": "Profile",
-      "at": "2026-11-28T07:59:11Z",
-      "url": "https://mohsen-niksirat.github.io/Profile/",
-      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
     },
     {
       "repo": "News-Channel-Bot",
@@ -501,24 +523,6 @@
       "at": "2026-09-29T02:27:02Z",
       "url": "https://github.com/mohsen-niksirat/Horde_Survival_3D_Godot/releases/tag/v2.0.1",
       "body": "<html>\r <body>\r <!--StartFragment--><p class=\"m-0 mb-[14px]\" style=\"box-sizing: border-box; border: 0px solid; margin: 0px 0px 14px; padding: 0px; overscroll-behavior-x: none; color: rgb(244, 244, 245); font-family: system-ui, -apple-system, BlinkMacSystemFont"
-    },
-    {
-      "repo": "DailyEnglishBot",
-      "slug": null,
-      "tag": "Open Source",
-      "name": "DailyEnglishBot",
-      "at": "2026-09-22T23:41:56Z",
-      "url": "https://github.com/mohsen-niksirat/DailyEnglishBot",
-      "body": "🎓 Daily AI English lessons + quizzes for Telegram channels (word + idiom + example, weekly leaderboard, FA/EN UI)"
-    },
-    {
-      "repo": "AIDahl",
-      "slug": "aidahl",
-      "tag": "Open Source",
-      "name": "AIDahl",
-      "at": "2026-09-20T18:48:37Z",
-      "url": "https://github.com/mohsen-niksirat/AIDahl",
-      "body": "Multi-provider Telegram AI assistant built on a Bring-Your-Own-Key (BYOK) architecture with OpenRouter & OpenAI-compatible endpoints, real-time message streaming, named multi-chat threads, Supabase persistence, token quotas, and an optional Manus Agent mode for image generation, editing, and deep web research."
     }
   ]
 }
