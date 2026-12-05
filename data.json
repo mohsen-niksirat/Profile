@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:57:50.667Z",
+  "generatedAt": "2026-12-05T07:59:12.442Z",
   "totals": {
     "stars": 138,
     "forks": 8,
@@ -49,7 +49,7 @@
       "stars": 9,
       "forks": 1,
       "language": "HTML",
-      "pushedAt": "2026-12-04T20:48:26Z",
+      "pushedAt": "2026-12-05T02:54:40Z",
       "description": "A web app to explore public Telegram channels"
     },
     "speakai-coach": {
@@ -181,15 +181,37 @@
     {
       "m": "2026-12-04",
       "v": 138
+    },
+    {
+      "m": "2026-12-05",
+      "v": 138
     }
   ],
   "timeline": [
+    {
+      "repo": "News-Channel-Bot",
+      "slug": null,
+      "tag": "Live",
+      "name": "News-Channel-Bot",
+      "at": "2026-12-05T07:48:31Z",
+      "url": "https://mohsen-niksirat.github.io/News-Channel-Bot/",
+      "body": "🤖 Turn RSS news feeds into AI-written Persian posts for your Telegram channel — auto/manual publishing, review queue, filters & digest."
+    },
+    {
+      "repo": "9router-android",
+      "slug": null,
+      "tag": "v1.0.12",
+      "name": "9Router Android v1.0.12",
+      "at": "2026-12-05T06:31:14Z",
+      "url": "https://github.com/mohsen-niksirat/9router-android/releases/tag/v1.0.12",
+      "body": "## 9Router Android v1.0.12 (Signed Release APK) Signed Android release APK (`versionName` `1.0.12`, `versionCode` `8`). ### Added"
+    },
     {
       "repo": "VPN-Finder",
       "slug": null,
       "tag": "Live",
       "name": "VPN-Finder",
-      "at": "2026-12-04T20:03:23Z",
+      "at": "2026-12-05T04:35:14Z",
       "url": "https://mohsen-niksirat.github.io/VPN-Finder/",
       "body": "Telegram Mini App + Bot that browses the PublicVPNList catalog (API v1) by country and protocol (VLESS, Shadowsocks, VMess, OpenVPN, Hysteria2, Trojan)."
     },
@@ -198,7 +220,7 @@
       "slug": null,
       "tag": "Live",
       "name": "Profile",
-      "at": "2026-12-04T08:00:48Z",
+      "at": "2026-12-04T20:57:52Z",
       "url": "https://mohsen-niksirat.github.io/Profile/",
       "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
     },
@@ -219,15 +241,6 @@
       "at": "2026-12-03T22:35:18Z",
       "url": "https://github.com/mohsen-niksirat/9router-android/releases/tag/v1.0.11",
       "body": "## 9Router Android v1.0.11 (Signed Release APK) Signed Android release APK (`versionName` `1.0.11`, `versionCode` `7`). ### Added"
-    },
-    {
-      "repo": "News-Channel-Bot",
-      "slug": null,
-      "tag": "Live",
-      "name": "News-Channel-Bot",
-      "at": "2026-12-03T21:21:13Z",
-      "url": "https://mohsen-niksirat.github.io/News-Channel-Bot/",
-      "body": "🤖 Turn RSS news feeds into AI-written Persian posts for your Telegram channel — auto/manual publishing, review queue, filters & digest."
     },
     {
       "repo": "9router-android",
@@ -534,15 +547,6 @@
       "at": "2026-10-10T16:11:32Z",
       "url": "https://mohsen-niksirat.github.io/CinePlay/",
       "body": ""
-    },
-    {
-      "repo": "SpeakAI-Coach",
-      "slug": "speakai-coach",
-      "tag": "Live",
-      "name": "SpeakAI-Coach",
-      "at": "2026-09-30T18:04:58Z",
-      "url": "https://mohsen-niksirat.github.io/SpeakAI-Coach/",
-      "body": "Real-time AI speaking and conversation coach for IELTS preparation and everyday English fluency — offering live voice dialogue, turn-by-turn grammar & pronunciation corrections, 8 distinct coach personas, a 6-dimension evaluation report, and realistic IELTS Speaking band estimation."
     }
   ]
 }
