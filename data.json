@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T20:39:43.599Z",
+  "generatedAt": "2026-12-06T07:46:18.594Z",
   "totals": {
-    "stars": 138,
+    "stars": 139,
     "forks": 9,
     "repos": 52,
     "followers": 56,
-    "last30": 20
+    "last30": 21
   },
   "bio": "CS grad (BSc + MSc) building practical web apps & tools. Languages, finance, and productivity — shipped with AI-assisted development",
   "growthSource": "daily-snapshots",
@@ -49,7 +49,7 @@
       "stars": 9,
       "forks": 1,
       "language": "HTML",
-      "pushedAt": "2026-12-05T20:28:01Z",
+      "pushedAt": "2026-12-06T02:20:31Z",
       "description": "A web app to explore public Telegram channels"
     },
     "speakai-coach": {
@@ -185,9 +185,31 @@
     {
       "m": "2026-12-05",
       "v": 138
+    },
+    {
+      "m": "2026-12-06",
+      "v": 139
     }
   ],
   "timeline": [
+    {
+      "repo": "VPN-Finder",
+      "slug": null,
+      "tag": "Live",
+      "name": "VPN-Finder",
+      "at": "2026-12-06T02:54:50Z",
+      "url": "https://mohsen-niksirat.github.io/VPN-Finder/",
+      "body": "Telegram Mini App + Bot that browses the PublicVPNList catalog (API v1) by country and protocol (VLESS, Shadowsocks, VMess, OpenVPN, Hysteria2, Trojan)."
+    },
+    {
+      "repo": "Profile",
+      "slug": null,
+      "tag": "Live",
+      "name": "Profile",
+      "at": "2026-12-05T20:39:44Z",
+      "url": "https://mohsen-niksirat.github.io/Profile/",
+      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
+    },
     {
       "repo": "ava-sima",
       "slug": null,
@@ -205,15 +227,6 @@
       "at": "2026-12-05T14:45:40Z",
       "url": "https://github.com/mohsen-niksirat/Repodest-Extension/releases/tag/v2.1.0",
       "body": "**Full Changelog**: https://github.com/mohsen-niksirat/Repodest-Extension/compare/v1.5.0...v2.1.0"
-    },
-    {
-      "repo": "VPN-Finder",
-      "slug": null,
-      "tag": "Live",
-      "name": "VPN-Finder",
-      "at": "2026-12-05T13:56:40Z",
-      "url": "https://mohsen-niksirat.github.io/VPN-Finder/",
-      "body": "Telegram Mini App + Bot that browses the PublicVPNList catalog (API v1) by country and protocol (VLESS, Shadowsocks, VMess, OpenVPN, Hysteria2, Trojan)."
     },
     {
       "repo": "api-key-manager",
@@ -241,15 +254,6 @@
       "at": "2026-12-05T08:18:46Z",
       "url": "https://mohsen-niksirat.github.io/News-Channel-Bot/",
       "body": "🤖 Turn RSS news feeds into AI-written Persian posts for your Telegram channel — auto/manual publishing, review queue, filters & digest."
-    },
-    {
-      "repo": "Profile",
-      "slug": null,
-      "tag": "Live",
-      "name": "Profile",
-      "at": "2026-12-05T07:59:14Z",
-      "url": "https://mohsen-niksirat.github.io/Profile/",
-      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
     },
     {
       "repo": "9router-android",
