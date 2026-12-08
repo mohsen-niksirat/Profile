@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T02:15:35.018Z",
+  "generatedAt": "2026-12-08T18:43:36.830Z",
   "totals": {
     "stars": 139,
     "forks": 9,
-    "repos": 53,
+    "repos": 54,
     "followers": 56,
     "last30": 21
   },
@@ -49,7 +49,7 @@
       "stars": 9,
       "forks": 1,
       "language": "HTML",
-      "pushedAt": "2026-12-07T17:14:16Z",
+      "pushedAt": "2026-12-08T18:19:37Z",
       "description": "A web app to explore public Telegram channels"
     },
     "speakai-coach": {
@@ -201,20 +201,38 @@
   ],
   "timeline": [
     {
+      "repo": "Cinema",
+      "slug": null,
+      "tag": "Live",
+      "name": "Cinema",
+      "at": "2026-12-08T17:48:59Z",
+      "url": "https://mohsen-niksirat.github.io/Cinema/",
+      "body": "🎬 Cinema Sermovie — Movie browsing and discovery platform"
+    },
+    {
       "repo": "VPN-Finder",
       "slug": null,
       "tag": "Live",
       "name": "VPN-Finder",
-      "at": "2026-12-07T23:55:45Z",
+      "at": "2026-12-08T17:44:00Z",
       "url": "https://mohsen-niksirat.github.io/VPN-Finder/",
       "body": "Telegram Mini App + Bot that browses the PublicVPNList catalog (API v1) by country and protocol (VLESS, Shadowsocks, VMess, OpenVPN, Hysteria2, Trojan)."
+    },
+    {
+      "repo": "News-Channel-Bot",
+      "slug": null,
+      "tag": "Live",
+      "name": "News-Channel-Bot",
+      "at": "2026-12-08T14:21:45Z",
+      "url": "https://mohsen-niksirat.github.io/News-Channel-Bot/",
+      "body": "🤖 Turn RSS news feeds into AI-written Persian posts for your Telegram channel — auto/manual publishing, review queue, filters & digest."
     },
     {
       "repo": "CineScore",
       "slug": null,
       "tag": "Live",
       "name": "CineScore",
-      "at": "2026-12-07T10:24:03Z",
+      "at": "2026-12-08T12:15:48Z",
       "url": "https://mohsen-niksirat.github.io/CineScore/",
       "body": "🎬 CineScore — Movie rating and scoring system"
     },
@@ -223,18 +241,9 @@
       "slug": null,
       "tag": "Live",
       "name": "Profile",
-      "at": "2026-12-07T08:29:50Z",
+      "at": "2026-12-08T02:15:36Z",
       "url": "https://mohsen-niksirat.github.io/Profile/",
       "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
-    },
-    {
-      "repo": "Cinema",
-      "slug": null,
-      "tag": "Live",
-      "name": "Cinema",
-      "at": "2026-12-06T15:20:04Z",
-      "url": "https://mohsen-niksirat.github.io/Cinema/",
-      "body": "🎬 Cinema Sermovie — Movie browsing and discovery platform"
     },
     {
       "repo": "ava-sima",
@@ -262,15 +271,6 @@
       "at": "2026-12-05T10:12:22Z",
       "url": "https://mohsen-niksirat.github.io/api-key-manager/",
       "body": "A privacy-first, offline-first web application for managing your API keys across multiple providers. Built as a PWA (Progressive Web App) using plain HTML/CSS/JS - no server required, and all data stays locally in your browser."
-    },
-    {
-      "repo": "News-Channel-Bot",
-      "slug": null,
-      "tag": "Live",
-      "name": "News-Channel-Bot",
-      "at": "2026-12-05T08:18:46Z",
-      "url": "https://mohsen-niksirat.github.io/News-Channel-Bot/",
-      "body": "🤖 Turn RSS news feeds into AI-written Persian posts for your Telegram channel — auto/manual publishing, review queue, filters & digest."
     },
     {
       "repo": "9router-android",
