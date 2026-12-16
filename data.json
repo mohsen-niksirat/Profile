@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:40:50.078Z",
+  "generatedAt": "2026-12-16T21:12:50.834Z",
   "totals": {
     "stars": 139,
     "forks": 7,
@@ -42,14 +42,14 @@
       "stars": 7,
       "forks": 2,
       "language": "GDScript",
-      "pushedAt": "2026-12-16T02:51:01Z",
+      "pushedAt": "2026-12-16T19:10:56Z",
       "description": "3D version of HordeSurvival - You can play it in your browsers"
     },
     "tgexplorer": {
       "stars": 9,
       "forks": 1,
       "language": "HTML",
-      "pushedAt": "2026-12-16T05:56:48Z",
+      "pushedAt": "2026-12-16T17:14:06Z",
       "description": "A web app to explore public Telegram channels"
     },
     "speakai-coach": {
@@ -98,7 +98,7 @@
       "stars": 3,
       "forks": 0,
       "language": "Python",
-      "pushedAt": "2026-12-15T22:25:53Z",
+      "pushedAt": "2026-12-16T14:38:41Z",
       "description": "Ravaan (روان) — Windows typing assistant for bilingual Persian/English typists: layout conversion, smart ZWNJ, autocorrect, snippets, Jalali dates, and more."
     },
     "devcompass": {
@@ -237,27 +237,81 @@
       "slug": null,
       "tag": "Live",
       "name": "VPN-Finder",
-      "at": "2026-12-16T01:57:21Z",
+      "at": "2026-12-16T20:06:45Z",
       "url": "https://mohsen-niksirat.github.io/VPN-Finder/",
       "body": "Telegram Mini App + Bot that browses the PublicVPNList catalog (API v1) by country and protocol (VLESS, Shadowsocks, VMess, OpenVPN, Hysteria2, Trojan)."
     },
     {
-      "repo": "Ravaan",
-      "slug": "ravaan",
-      "tag": "v3.2.2",
-      "name": "Ravaan v3.2.2",
-      "at": "2026-12-15T22:28:52Z",
-      "url": "https://github.com/mohsen-niksirat/Ravaan/releases/tag/v3.2.2",
-      "body": "# Ravaan (روان) v3.2.2\r \r ---\r"
+      "repo": "News-Channel-Bot",
+      "slug": null,
+      "tag": "Live",
+      "name": "News-Channel-Bot",
+      "at": "2026-12-16T17:31:05Z",
+      "url": "https://mohsen-niksirat.github.io/News-Channel-Bot/",
+      "body": "🤖 Turn RSS news feeds into AI-written Persian posts for your Telegram channel — auto/manual publishing, review queue, filters & digest."
     },
     {
       "repo": "Ravaan",
       "slug": "ravaan",
-      "tag": "v3.2.0",
-      "name": "Ravaan v3.2.0",
-      "at": "2026-12-15T21:40:39Z",
-      "url": "https://github.com/mohsen-niksirat/Ravaan/releases/tag/v3.2.0",
-      "body": "# Ravaan (روان) v3.2.0\r \r ---\r"
+      "tag": "v4.0.0",
+      "name": "Ravaan v4.0.0",
+      "at": "2026-12-16T14:41:22Z",
+      "url": "https://github.com/mohsen-niksirat/Ravaan/releases/tag/v4.0.0",
+      "body": "# Ravaan (روان) v4.0.0\r \r ---\r"
+    },
+    {
+      "repo": "Ravaan",
+      "slug": "ravaan",
+      "tag": "v3.9.0",
+      "name": "Ravaan v3.9.0",
+      "at": "2026-12-16T14:32:25Z",
+      "url": "https://github.com/mohsen-niksirat/Ravaan/releases/tag/v3.9.0",
+      "body": "# Ravaan (روان) v3.9.0\r \r ---\r"
+    },
+    {
+      "repo": "Ravaan",
+      "slug": "ravaan",
+      "tag": "v3.8.0",
+      "name": "Ravaan v3.8.0",
+      "at": "2026-12-16T14:23:17Z",
+      "url": "https://github.com/mohsen-niksirat/Ravaan/releases/tag/v3.8.0",
+      "body": "# Ravaan (روان) v3.8.0\r \r ---\r"
+    },
+    {
+      "repo": "Ravaan",
+      "slug": "ravaan",
+      "tag": "v3.7.0",
+      "name": "Ravaan v3.7.0",
+      "at": "2026-12-16T14:17:10Z",
+      "url": "https://github.com/mohsen-niksirat/Ravaan/releases/tag/v3.7.0",
+      "body": "# Ravaan (روان) v3.7.0\r \r ---\r"
+    },
+    {
+      "repo": "Ravaan",
+      "slug": "ravaan",
+      "tag": "v3.6.0",
+      "name": "Ravaan v3.6.0",
+      "at": "2026-12-16T14:10:20Z",
+      "url": "https://github.com/mohsen-niksirat/Ravaan/releases/tag/v3.6.0",
+      "body": "# Ravaan (روان) v3.6.0\r \r ---\r"
+    },
+    {
+      "repo": "CineScore",
+      "slug": null,
+      "tag": "Live",
+      "name": "CineScore",
+      "at": "2026-12-16T12:47:58Z",
+      "url": "https://mohsen-niksirat.github.io/CineScore/",
+      "body": "🎬 CineScore — Movie rating and scoring system"
+    },
+    {
+      "repo": "Profile",
+      "slug": null,
+      "tag": "Live",
+      "name": "Profile",
+      "at": "2026-12-16T08:40:51Z",
+      "url": "https://mohsen-niksirat.github.io/Profile/",
+      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
     },
     {
       "repo": "ava-sima",
@@ -269,15 +323,6 @@
       "body": "آوا و سیما — وب‌اپلیکیشن و PWA ساده و شی‌گرا برای پخش زنده رادیو و تلویزیون خبری فارسی (مناسب سالمندان) | Senior-friendly Persian Live News Radio & TV PWA"
     },
     {
-      "repo": "CineScore",
-      "slug": null,
-      "tag": "Live",
-      "name": "CineScore",
-      "at": "2026-12-15T20:48:18Z",
-      "url": "https://mohsen-niksirat.github.io/CineScore/",
-      "body": "🎬 CineScore — Movie rating and scoring system"
-    },
-    {
       "repo": "Cinema",
       "slug": null,
       "tag": "Live",
@@ -285,24 +330,6 @@
       "at": "2026-12-15T17:47:58Z",
       "url": "https://mohsen-niksirat.github.io/Cinema/",
       "body": "🎬 Cinema Sermovie — Movie browsing and discovery platform"
-    },
-    {
-      "repo": "News-Channel-Bot",
-      "slug": null,
-      "tag": "Live",
-      "name": "News-Channel-Bot",
-      "at": "2026-12-15T16:15:46Z",
-      "url": "https://mohsen-niksirat.github.io/News-Channel-Bot/",
-      "body": "🤖 Turn RSS news feeds into AI-written Persian posts for your Telegram channel — auto/manual publishing, review queue, filters & digest."
-    },
-    {
-      "repo": "Profile",
-      "slug": null,
-      "tag": "Live",
-      "name": "Profile",
-      "at": "2026-12-15T14:07:03Z",
-      "url": "https://mohsen-niksirat.github.io/Profile/",
-      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
     },
     {
       "repo": "helen-web",
@@ -431,15 +458,6 @@
       "body": "Personal Tech Blog & Systems Portfolio"
     },
     {
-      "repo": "Ravaan",
-      "slug": "ravaan",
-      "tag": "v3.1.0",
-      "name": "Ravaan v3.1.0",
-      "at": "2026-11-23T18:13:57Z",
-      "url": "https://github.com/mohsen-niksirat/Ravaan/releases/tag/v3.1.0",
-      "body": "# Ravaan (روان) v3.1.0\r \r ---\r"
-    },
-    {
       "repo": "Repodest-Extension",
       "slug": null,
       "tag": "v1.5.0",
@@ -474,24 +492,6 @@
       "at": "2026-11-20T20:51:01Z",
       "url": "https://github.com/mohsen-niksirat/tgexplorer/releases/tag/v1.8.0",
       "body": "- **Design system** — Telegram-native tokens (`themeParams` integration), flat surfaces with no decorative gradients or glassmorphism, and a dark theme that is no longer pitch black. - **Icons** — every UI emoji replaced by a single consistent `20×20` inline S"
-    },
-    {
-      "repo": "Ravaan",
-      "slug": "ravaan",
-      "tag": "v3.0.0",
-      "name": "Ravaan v3.0.0",
-      "at": "2026-11-16T15:49:53Z",
-      "url": "https://github.com/mohsen-niksirat/Ravaan/releases/tag/v3.0.0",
-      "body": "# Ravaan (روان) v3.0.0\r \r ---\r"
-    },
-    {
-      "repo": "Ravaan",
-      "slug": "ravaan",
-      "tag": "v2.7.4",
-      "name": "Ravaan v2.7.4",
-      "at": "2026-11-13T06:43:54Z",
-      "url": "https://github.com/mohsen-niksirat/Ravaan/releases/tag/v2.7.4",
-      "body": "# Ravaan (روان) v2.7.4\r \r ---\r"
     },
     {
       "repo": "Playlist_podcast_bot",
