@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:23:41.216Z",
+  "generatedAt": "2026-12-17T22:13:28.955Z",
   "totals": {
     "stars": 139,
     "forks": 7,
@@ -42,14 +42,14 @@
       "stars": 7,
       "forks": 2,
       "language": "GDScript",
-      "pushedAt": "2026-12-16T19:10:56Z",
+      "pushedAt": "2026-12-17T21:04:26Z",
       "description": "3D version of HordeSurvival - You can play it in your browsers"
     },
     "tgexplorer": {
       "stars": 9,
       "forks": 1,
       "language": "HTML",
-      "pushedAt": "2026-12-17T13:00:30Z",
+      "pushedAt": "2026-12-17T19:46:01Z",
       "description": "A web app to explore public Telegram channels"
     },
     "speakai-coach": {
@@ -237,13 +237,49 @@
   ],
   "timeline": [
     {
+      "repo": "News-Channel-Bot",
+      "slug": null,
+      "tag": "Live",
+      "name": "News-Channel-Bot",
+      "at": "2026-12-17T21:39:47Z",
+      "url": "https://mohsen-niksirat.github.io/News-Channel-Bot/",
+      "body": "🤖 Turn RSS news feeds into AI-written Persian posts for your Telegram channel — auto/manual publishing, review queue, filters & digest."
+    },
+    {
+      "repo": "Horde_Survival_3D_Godot",
+      "slug": "horde-survival-3d",
+      "tag": "v2.1.1",
+      "name": "v2.1.1",
+      "at": "2026-12-17T20:31:53Z",
+      "url": "https://github.com/mohsen-niksirat/Horde_Survival_3D_Godot/releases/tag/v2.1.1",
+      "body": "# Changelog All notable changes to HordeSurvival 3D are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)"
+    },
+    {
       "repo": "VPN-Finder",
       "slug": null,
       "tag": "Live",
       "name": "VPN-Finder",
-      "at": "2026-12-17T12:28:54Z",
+      "at": "2026-12-17T19:29:27Z",
       "url": "https://mohsen-niksirat.github.io/VPN-Finder/",
       "body": "Telegram Mini App + Bot that browses the PublicVPNList catalog (API v1) by country and protocol (VLESS, Shadowsocks, VMess, OpenVPN, Hysteria2, Trojan)."
+    },
+    {
+      "repo": "Horde_Survival_3D_Godot",
+      "slug": "horde-survival-3d",
+      "tag": "v2.1.0",
+      "name": "v2.1.0",
+      "at": "2026-12-17T18:51:07Z",
+      "url": "https://github.com/mohsen-niksirat/Horde_Survival_3D_Godot/releases/tag/v2.1.0",
+      "body": "# Changelog All notable changes to HordeSurvival 3D are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)"
+    },
+    {
+      "repo": "Profile",
+      "slug": null,
+      "tag": "Live",
+      "name": "Profile",
+      "at": "2026-12-17T13:23:42Z",
+      "url": "https://mohsen-niksirat.github.io/Profile/",
+      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
     },
     {
       "repo": "CineScore",
@@ -255,15 +291,6 @@
       "body": "🎬 CineScore — Movie rating and scoring system"
     },
     {
-      "repo": "Profile",
-      "slug": null,
-      "tag": "Live",
-      "name": "Profile",
-      "at": "2026-12-17T06:03:33Z",
-      "url": "https://mohsen-niksirat.github.io/Profile/",
-      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
-    },
-    {
       "repo": "Cinema",
       "slug": null,
       "tag": "Live",
@@ -271,15 +298,6 @@
       "at": "2026-12-16T21:12:52Z",
       "url": "https://mohsen-niksirat.github.io/Cinema/",
       "body": "🎬 Cinema Sermovie — Movie browsing and discovery platform"
-    },
-    {
-      "repo": "News-Channel-Bot",
-      "slug": null,
-      "tag": "Live",
-      "name": "News-Channel-Bot",
-      "at": "2026-12-16T17:31:05Z",
-      "url": "https://mohsen-niksirat.github.io/News-Channel-Bot/",
-      "body": "🤖 Turn RSS news feeds into AI-written Persian posts for your Telegram channel — auto/manual publishing, review queue, filters & digest."
     },
     {
       "repo": "Ravaan",
@@ -577,24 +595,6 @@
       "at": "2026-10-12T17:14:02Z",
       "url": "https://github.com/mohsen-niksirat/ReadNer/releases/tag/v0.1.0",
       "body": "معرفی امکانات اصلی شامل:\r 🧠 الگوریتم تکرار فاصله‌دار علمی FSRS و جعبه لایتنر\r 🗣️ مربی مکالمه صوتی دوطرفه SpeakAI Voice Coach با تشخیص گفتار و تلفظ محلی (TTS)\r"
-    },
-    {
-      "repo": "CinePlay",
-      "slug": null,
-      "tag": "Live",
-      "name": "CinePlay",
-      "at": "2026-10-10T16:11:32Z",
-      "url": "https://mohsen-niksirat.github.io/CinePlay/",
-      "body": ""
-    },
-    {
-      "repo": "SpeakAI-Coach",
-      "slug": "speakai-coach",
-      "tag": "Live",
-      "name": "SpeakAI-Coach",
-      "at": "2026-09-30T18:04:58Z",
-      "url": "https://mohsen-niksirat.github.io/SpeakAI-Coach/",
-      "body": "Real-time AI speaking and conversation coach for IELTS preparation and everyday English fluency — offering live voice dialogue, turn-by-turn grammar & pronunciation corrections, 8 distinct coach personas, a 6-dimension evaluation report, and realistic IELTS Speaking band estimation."
     }
   ]
 }
