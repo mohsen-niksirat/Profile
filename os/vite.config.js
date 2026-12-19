@@ -10,8 +10,8 @@ const root = dirname(fileURLToPath(import.meta.url));
 // pages it links to (/Profile/p/, /Profile/timeline/, /Profile/assets/, data.json …).
 const site = resolve(root, "..");
 const src = (p) => resolve(root, "src", p);
-const BASE = "/Profile/";
-const BASE_PREFIX = "/Profile";
+const BASE = "/";
+const BASE_PREFIX = "";
 
 // In dev, serve the site's own static files (screenshots, data.json, the
 // generated /p/ and /timeline/ pages) under /Profile/... so links and images
@@ -21,7 +21,7 @@ const serveSiteRoot = () => ({
   configureServer(server) {
     server.middlewares.use((req, res, next) => {
       let path = decodeURIComponent((req.url ?? "/").split("?")[0]);
-      if (path.startsWith(`${BASE_PREFIX}/`)) path = path.slice(BASE_PREFIX.length);
+      if (BASE_PREFIX && path.startsWith(`${BASE_PREFIX}/`)) path = path.slice(BASE_PREFIX.length);
       if (!/^\/(assets|p|timeline)\/|^\/[\w.-]+\.(json|png|webp|txt|xml|pdf)$/.test(path)) {
         return next();
       }

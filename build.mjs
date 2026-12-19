@@ -8,8 +8,8 @@
  */
 import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 
-const BASE = '/Profile';
-const ORIGIN = 'https://mohsen-niksirat.github.io/Profile';
+const BASE = '';
+const ORIGIN = 'https://mohsen.loc.cc';
 const GH = 'https://github.com/mohsen-niksirat';
 const { person, projects } = JSON.parse(await readFile('projects.json', 'utf8'));
 

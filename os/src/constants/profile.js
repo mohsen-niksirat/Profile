@@ -21,8 +21,8 @@ export const profile = {
   telegramUrl: "https://t.me/mohsenniksirat",
   githubHandle: "@mohsen-niksirat",
   githubUrl: "https://github.com/mohsen-niksirat",
-  website: "https://mohsen-niksirat.github.io/Profile/",
-  host: "mohsen-niksirat.github.io/Profile",
+  website: "https://mohsen.loc.cc/",
+  host: "mohsen.loc.cc",
   resumeUrl: asset("/files/mohsen-niksirat-resume.pdf"),
   availability: "Open to remote collaborations, AI product roles & open-source partnerships",
   summary: [

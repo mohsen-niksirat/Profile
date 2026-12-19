@@ -19,7 +19,7 @@ import { useContent } from "../i18n/content";
 import { useLocale, useT } from "../i18n";
 import { useBackLayer } from "../hooks/useBackLayer";
 
-const HOST = "mohsen-niksirat.github.io/Profile";
+const HOST = "mohsen.loc.cc";
 const INDEX = { type: "index" };
 
 const pagePath = (page) =>

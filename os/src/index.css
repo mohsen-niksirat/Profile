@@ -40,8 +40,8 @@
   --shadow-pop: 0 0 0 0.5px rgb(0 0 0 / 0.12), 0 18px 48px -12px rgb(16 24 40 / 0.35);
   --tl-idle: #d4d4d8;
 
-  --wallpaper-light: url("/Profile/images/wallpapers/wallpaper.webp");
-  --wallpaper-dark: url("/Profile/images/wallpapers/dark-default.webp");
+  --wallpaper-light: url("/images/wallpapers/wallpaper.webp");
+  --wallpaper-dark: url("/images/wallpapers/dark-default.webp");
 }
 
 .dark {

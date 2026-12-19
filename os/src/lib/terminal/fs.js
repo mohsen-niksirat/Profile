@@ -215,7 +215,7 @@ export const buildFs = (commandNames = []) =>
       hostname: file(`${HOSTNAME}\n`),
       motd: file(`${funFacts[0]}\n`),
       "os-release": file(
-        'NAME="PortfolioOS"\nVERSION="2.1"\nID=portfolio\nPRETTY_NAME="PortfolioOS 2.1 (React 19)"\nHOME_URL="https://mohsen-niksirat.github.io/Profile/"\n',
+        'NAME="PortfolioOS"\nVERSION="2.1"\nID=portfolio\nPRETTY_NAME="PortfolioOS 2.1 (React 19)"\nHOME_URL="https://mohsen.loc.cc/"\n',
       ),
       shells: file("/bin/zsh\n"),
     }),
