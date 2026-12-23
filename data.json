@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T23:15:59.400Z",
+  "generatedAt": "2026-12-23T06:13:08.613Z",
   "totals": {
-    "stars": 139,
+    "stars": 140,
     "forks": 8,
     "repos": 56,
     "followers": 58,
-    "last30": 6
+    "last30": 4
   },
   "bio": "CS grad (BSc + MSc) building practical web apps & tools. Languages, finance, and productivity — shipped with AI-assisted development",
   "growthSource": "daily-snapshots",
@@ -39,7 +39,7 @@
       "description": "Universal Multi-Provider AI Gateway & Telegram Mini App. Intelligently route, load-balance (Round-Robin, Smart Router, Fallback), and pool API keys across Gemini, Groq, DeepSeek, OpenAI with per-user encryption & vision support."
     },
     "horde-survival-3d": {
-      "stars": 7,
+      "stars": 8,
       "forks": 2,
       "language": "GDScript",
       "pushedAt": "2026-12-18T02:53:29Z",
@@ -49,7 +49,7 @@
       "stars": 9,
       "forks": 1,
       "language": "HTML",
-      "pushedAt": "2026-12-22T23:03:57Z",
+      "pushedAt": "2026-12-23T05:58:35Z",
       "description": "A web app to explore public Telegram channels"
     },
     "speakai-coach": {
@@ -253,6 +253,10 @@
     {
       "m": "2026-12-22",
       "v": 139
+    },
+    {
+      "m": "2026-12-23",
+      "v": 140
     }
   ],
   "timeline": [
@@ -261,9 +265,18 @@
       "slug": null,
       "tag": "Live",
       "name": "VPN-Finder",
-      "at": "2026-12-22T20:55:51Z",
+      "at": "2026-12-23T01:58:02Z",
       "url": "https://mohsen-niksirat.github.io/VPN-Finder/",
       "body": "Telegram Mini App + Bot that browses the PublicVPNList catalog (API v1) by country and protocol (VLESS, Shadowsocks, VMess, OpenVPN, Hysteria2, Trojan)."
+    },
+    {
+      "repo": "Profile",
+      "slug": null,
+      "tag": "Live",
+      "name": "Profile",
+      "at": "2026-12-22T23:16:00Z",
+      "url": "https://mohsen-niksirat.github.io/Profile/",
+      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
     },
     {
       "repo": "News-Channel-Bot",
@@ -273,15 +286,6 @@
       "at": "2026-12-22T14:27:55Z",
       "url": "https://mohsen-niksirat.github.io/News-Channel-Bot/",
       "body": "🤖 Turn RSS news feeds into AI-written Persian posts for your Telegram channel — auto/manual publishing, review queue, filters & digest."
-    },
-    {
-      "repo": "Profile",
-      "slug": null,
-      "tag": "Live",
-      "name": "Profile",
-      "at": "2026-12-22T14:17:09Z",
-      "url": "https://mohsen-niksirat.github.io/Profile/",
-      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
     },
     {
       "repo": "CineScore",
