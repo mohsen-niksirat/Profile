@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T14:00:27.766Z",
+  "generatedAt": "2026-12-23T23:11:40.295Z",
   "totals": {
     "stars": 140,
     "forks": 8,
@@ -49,7 +49,7 @@
       "stars": 9,
       "forks": 1,
       "language": "HTML",
-      "pushedAt": "2026-12-23T13:45:47Z",
+      "pushedAt": "2026-12-23T20:40:12Z",
       "description": "A web app to explore public Telegram channels"
     },
     "speakai-coach": {
@@ -98,7 +98,7 @@
       "stars": 3,
       "forks": 0,
       "language": "Python",
-      "pushedAt": "2026-12-19T17:07:14Z",
+      "pushedAt": "2026-12-23T21:25:50Z",
       "description": "Ravaan (روان) — Windows typing assistant for bilingual Persian/English typists: layout conversion, smart ZWNJ, autocorrect, snippets, Jalali dates, and more."
     },
     "devcompass": {
@@ -265,9 +265,45 @@
       "slug": null,
       "tag": "Live",
       "name": "VPN-Finder",
-      "at": "2026-12-23T08:37:27Z",
+      "at": "2026-12-23T22:37:19Z",
       "url": "https://mohsen-niksirat.github.io/VPN-Finder/",
       "body": "Telegram Mini App + Bot that browses the PublicVPNList catalog (API v1) by country and protocol (VLESS, Shadowsocks, VMess, OpenVPN, Hysteria2, Trojan)."
+    },
+    {
+      "repo": "Ravaan",
+      "slug": "ravaan",
+      "tag": "v4.4.1",
+      "name": "Ravaan v4.4.1",
+      "at": "2026-12-23T21:29:01Z",
+      "url": "https://github.com/mohsen-niksirat/Ravaan/releases/tag/v4.4.1",
+      "body": "# Ravaan (روان) v4.4.1\r \r ---\r"
+    },
+    {
+      "repo": "Ravaan",
+      "slug": "ravaan",
+      "tag": "v4.2.0",
+      "name": "Ravaan v4.2.0",
+      "at": "2026-12-23T15:34:05Z",
+      "url": "https://github.com/mohsen-niksirat/Ravaan/releases/tag/v4.2.0",
+      "body": "# Ravaan (روان) v4.2.0\r \r ---\r"
+    },
+    {
+      "repo": "News-Channel-Bot",
+      "slug": null,
+      "tag": "Live",
+      "name": "News-Channel-Bot",
+      "at": "2026-12-23T15:01:46Z",
+      "url": "https://mohsen-niksirat.github.io/News-Channel-Bot/",
+      "body": "🤖 Turn RSS news feeds into AI-written Persian posts for your Telegram channel — auto/manual publishing, review queue, filters & digest."
+    },
+    {
+      "repo": "Profile",
+      "slug": null,
+      "tag": "Live",
+      "name": "Profile",
+      "at": "2026-12-23T14:00:30Z",
+      "url": "http://mohsen.loc.cc/",
+      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
     },
     {
       "repo": "CineScore",
@@ -277,24 +313,6 @@
       "at": "2026-12-23T07:43:56Z",
       "url": "https://mohsen-niksirat.github.io/CineScore/",
       "body": "🎬 CineScore — Movie rating and scoring system"
-    },
-    {
-      "repo": "Profile",
-      "slug": null,
-      "tag": "Live",
-      "name": "Profile",
-      "at": "2026-12-23T06:13:10Z",
-      "url": "https://mohsen-niksirat.github.io/Profile/",
-      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
-    },
-    {
-      "repo": "News-Channel-Bot",
-      "slug": null,
-      "tag": "Live",
-      "name": "News-Channel-Bot",
-      "at": "2026-12-22T14:27:55Z",
-      "url": "https://mohsen-niksirat.github.io/News-Channel-Bot/",
-      "body": "🤖 Turn RSS news feeds into AI-written Persian posts for your Telegram channel — auto/manual publishing, review queue, filters & digest."
     },
     {
       "repo": "city-wreck",
@@ -376,24 +394,6 @@
       "at": "2026-12-16T14:32:25Z",
       "url": "https://github.com/mohsen-niksirat/Ravaan/releases/tag/v3.9.0",
       "body": "# Ravaan (روان) v3.9.0\r \r ---\r"
-    },
-    {
-      "repo": "Ravaan",
-      "slug": "ravaan",
-      "tag": "v3.8.0",
-      "name": "Ravaan v3.8.0",
-      "at": "2026-12-16T14:23:17Z",
-      "url": "https://github.com/mohsen-niksirat/Ravaan/releases/tag/v3.8.0",
-      "body": "# Ravaan (روان) v3.8.0\r \r ---\r"
-    },
-    {
-      "repo": "Ravaan",
-      "slug": "ravaan",
-      "tag": "v3.7.0",
-      "name": "Ravaan v3.7.0",
-      "at": "2026-12-16T14:17:10Z",
-      "url": "https://github.com/mohsen-niksirat/Ravaan/releases/tag/v3.7.0",
-      "body": "# Ravaan (روان) v3.7.0\r \r ---\r"
     },
     {
       "repo": "ava-sima",
