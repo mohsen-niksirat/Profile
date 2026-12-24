@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-24T06:19:36.711Z",
+  "generatedAt": "2026-12-24T18:54:26.098Z",
   "totals": {
-    "stars": 140,
+    "stars": 142,
     "forks": 8,
-    "repos": 57,
+    "repos": 58,
     "followers": 58,
-    "last30": 4
+    "last30": 6
   },
   "bio": "CS grad (BSc + MSc) building practical web apps & tools. Languages, finance, and productivity — shipped with AI-assisted development",
   "growthSource": "daily-snapshots",
@@ -46,10 +46,10 @@
       "description": "3D version of HordeSurvival - You can play it in your browsers"
     },
     "tgexplorer": {
-      "stars": 9,
+      "stars": 11,
       "forks": 1,
       "language": "HTML",
-      "pushedAt": "2026-12-24T01:27:36Z",
+      "pushedAt": "2026-12-24T18:44:06Z",
       "description": "A web app to explore public Telegram channels"
     },
     "speakai-coach": {
@@ -260,16 +260,34 @@
     },
     {
       "m": "2026-12-24",
-      "v": 140
+      "v": 142
     }
   ],
   "timeline": [
+    {
+      "repo": "nikan-runner",
+      "slug": null,
+      "tag": "Live",
+      "name": "nikan-runner",
+      "at": "2026-12-24T18:42:49Z",
+      "url": "https://nikan.mohsen.loc.cc/",
+      "body": ""
+    },
+    {
+      "repo": "city-wreck",
+      "slug": null,
+      "tag": "Live",
+      "name": "city-wreck",
+      "at": "2026-12-24T16:02:19Z",
+      "url": "http://game.mohsen.loc.cc/",
+      "body": ""
+    },
     {
       "repo": "div-kosh",
       "slug": null,
       "tag": "Live",
       "name": "div-kosh",
-      "at": "2026-12-24T05:41:06Z",
+      "at": "2026-12-24T14:41:23Z",
       "url": "https://mohsen-niksirat.github.io/div-kosh/",
       "body": ""
     },
@@ -278,9 +296,27 @@
       "slug": null,
       "tag": "Live",
       "name": "VPN-Finder",
-      "at": "2026-12-24T05:01:45Z",
+      "at": "2026-12-24T14:35:41Z",
       "url": "https://mohsen-niksirat.github.io/VPN-Finder/",
       "body": "Telegram Mini App + Bot that browses the PublicVPNList catalog (API v1) by country and protocol (VLESS, Shadowsocks, VMess, OpenVPN, Hysteria2, Trojan)."
+    },
+    {
+      "repo": "CineScore",
+      "slug": null,
+      "tag": "Live",
+      "name": "CineScore",
+      "at": "2026-12-24T07:46:38Z",
+      "url": "https://mohsen-niksirat.github.io/CineScore/",
+      "body": "🎬 CineScore — Movie rating and scoring system"
+    },
+    {
+      "repo": "Profile",
+      "slug": null,
+      "tag": "Live",
+      "name": "Profile",
+      "at": "2026-12-24T06:19:37Z",
+      "url": "http://mohsen.loc.cc/",
+      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
     },
     {
       "repo": "Ravaan",
@@ -301,24 +337,6 @@
       "body": "🤖 Turn RSS news feeds into AI-written Persian posts for your Telegram channel — auto/manual publishing, review queue, filters & digest."
     },
     {
-      "repo": "tgexplorer",
-      "slug": "tgexplorer",
-      "tag": "Live",
-      "name": "tgexplorer",
-      "at": "2026-12-24T01:27:36Z",
-      "url": "https://mohsen-niksirat.github.io/tgexplorer/",
-      "body": "A fast, distraction-free web directory and search interface for exploring public Telegram channels — featuring instant search, curated topic grids, channel preview modals, subscriber insights, and responsive desktop & mobile layouts."
-    },
-    {
-      "repo": "Profile",
-      "slug": null,
-      "tag": "Live",
-      "name": "Profile",
-      "at": "2026-12-23T23:11:41Z",
-      "url": "http://mohsen.loc.cc/",
-      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
-    },
-    {
       "repo": "Ravaan",
       "slug": "ravaan",
       "tag": "v4.4.1",
@@ -335,24 +353,6 @@
       "at": "2026-12-23T15:34:05Z",
       "url": "https://github.com/mohsen-niksirat/Ravaan/releases/tag/v4.2.0",
       "body": "# Ravaan (روان) v4.2.0\r \r ---\r"
-    },
-    {
-      "repo": "CineScore",
-      "slug": null,
-      "tag": "Live",
-      "name": "CineScore",
-      "at": "2026-12-23T07:43:56Z",
-      "url": "https://mohsen-niksirat.github.io/CineScore/",
-      "body": "🎬 CineScore — Movie rating and scoring system"
-    },
-    {
-      "repo": "city-wreck",
-      "slug": null,
-      "tag": "Live",
-      "name": "city-wreck",
-      "at": "2026-12-21T15:38:15Z",
-      "url": "http://game.mohsen.loc.cc/",
-      "body": ""
     },
     {
       "repo": "Cinema",
@@ -443,15 +443,6 @@
       "at": "2026-12-14T12:12:46Z",
       "url": "https://mohsen-niksirat.github.io/Mcp-Studio/",
       "body": "Visual IDE and testing workbench for Model Context Protocol (MCP) servers — connect to endpoints, browse exposed tools, resources, and prompt schemas, inspect raw JSON-RPC traffic, and invoke tool calls interactively from a clean studio UI."
-    },
-    {
-      "repo": "Repodest-Extension",
-      "slug": null,
-      "tag": "v2.1.0",
-      "name": "Repodest for GitHub v2.1.0",
-      "at": "2026-12-05T14:45:40Z",
-      "url": "https://github.com/mohsen-niksirat/Repodest-Extension/releases/tag/v2.1.0",
-      "body": "**Full Changelog**: https://github.com/mohsen-niksirat/Repodest-Extension/compare/v1.5.0...v2.1.0"
     },
     {
       "repo": "api-key-manager",
@@ -553,22 +544,22 @@
       "body": "Personal Tech Blog & Systems Portfolio"
     },
     {
-      "repo": "Repodest-Extension",
-      "slug": null,
-      "tag": "v1.5.0",
-      "name": "Repodest for GitHub v1.5.0",
-      "at": "2026-11-21T14:58:08Z",
-      "url": "https://github.com/mohsen-niksirat/Repodest-Extension/releases/tag/v1.5.0",
-      "body": "**Full Changelog**: https://github.com/mohsen-niksirat/Repodest-Extension/compare/v1.4.0...v1.5.0"
+      "repo": "tgexplorer",
+      "slug": "tgexplorer",
+      "tag": "v1.8.1",
+      "name": "v1.8.1",
+      "at": "2026-11-21T10:55:28Z",
+      "url": "https://github.com/mohsen-niksirat/tgexplorer/releases/tag/v1.8.1",
+      "body": "# 📜 Changelog\r \r Full version history of Telegram Explorer. The latest release is summarized in the\r"
     },
     {
-      "repo": "Repodest-Extension",
-      "slug": null,
-      "tag": "v1.4.0",
-      "name": "Repodest for GitHub v1.4.0",
-      "at": "2026-11-21T14:58:04Z",
-      "url": "https://github.com/mohsen-niksirat/Repodest-Extension/releases/tag/v1.4.0",
-      "body": "**Full Changelog**: https://github.com/mohsen-niksirat/Repodest-Extension/compare/v1.3.0...v1.4.0"
+      "repo": "tgexplorer",
+      "slug": "tgexplorer",
+      "tag": "v1.8.0",
+      "name": "v1.8.0",
+      "at": "2026-11-20T20:51:01Z",
+      "url": "https://github.com/mohsen-niksirat/tgexplorer/releases/tag/v1.8.0",
+      "body": "- **Design system** — Telegram-native tokens (`themeParams` integration), flat surfaces with no decorative gradients or glassmorphism, and a dark theme that is no longer pitch black. - **Icons** — every UI emoji replaced by a single consistent `20×20` inline S"
     },
     {
       "repo": "Playlist_podcast_bot",
@@ -589,24 +580,6 @@
       "body": "Smart vocabulary learning suite combining the modern FSRS spaced-repetition scheduler, an integrated PDF reader for click-to-card extraction, interactive WordWeb semantic graphs, 4,500+ CEFR (A1–C2) words, and support for 13 languages in an offline-first PWA — plus a native Kotlin + Jetpack Compose Android app (ReadNer)."
     },
     {
-      "repo": "Repodest-Extension",
-      "slug": null,
-      "tag": "v1.3.0",
-      "name": "Repodest for GitHub v1.3.0",
-      "at": "2026-11-04T19:22:23Z",
-      "url": "https://github.com/mohsen-niksirat/Repodest-Extension/releases/tag/v1.3.0",
-      "body": "**Full Changelog**: https://github.com/mohsen-niksirat/Repodest-Extension/compare/v1.2.0...v1.3.0"
-    },
-    {
-      "repo": "Repodest-Extension",
-      "slug": null,
-      "tag": "v1.2.0",
-      "name": "Repodest for GitHub v1.2.0",
-      "at": "2026-11-04T18:24:57Z",
-      "url": "https://github.com/mohsen-niksirat/Repodest-Extension/releases/tag/v1.2.0",
-      "body": "**Full Changelog**: https://github.com/mohsen-niksirat/Repodest-Extension/commits/v1.2.0"
-    },
-    {
       "repo": "CodeVis",
       "slug": "codevis",
       "tag": "Live",
@@ -623,6 +596,33 @@
       "at": "2026-10-25T21:16:44Z",
       "url": "https://mohsen-niksirat.github.io/Nebula-Drift/",
       "body": ""
+    },
+    {
+      "repo": "Tonora",
+      "slug": null,
+      "tag": "Live",
+      "name": "Tonora",
+      "at": "2026-10-24T18:59:36Z",
+      "url": "https://mohsen-niksirat.github.io/Tonora/",
+      "body": "Play · Learn · Compose — all in your browser."
+    },
+    {
+      "repo": "RepoLaunch",
+      "slug": null,
+      "tag": "Live",
+      "name": "RepoLaunch",
+      "at": "2026-10-19T20:46:55Z",
+      "url": "https://mohsen-niksirat.github.io/RepoLaunch/",
+      "body": "Turn any GitHub repository into a modern, high-converting landing page — in seconds."
+    },
+    {
+      "repo": "ReadNer",
+      "slug": null,
+      "tag": "v0.1.0",
+      "name": "LeitnerProMax v0.1.0",
+      "at": "2026-10-12T17:14:02Z",
+      "url": "https://github.com/mohsen-niksirat/ReadNer/releases/tag/v0.1.0",
+      "body": "معرفی امکانات اصلی شامل:\r 🧠 الگوریتم تکرار فاصله‌دار علمی FSRS و جعبه لایتنر\r 🗣️ مربی مکالمه صوتی دوطرفه SpeakAI Voice Coach با تشخیص گفتار و تلفظ محلی (TTS)\r"
     }
   ]
 }
