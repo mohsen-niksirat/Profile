@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-25T06:22:42.736Z",
+  "generatedAt": "2026-12-25T18:48:20.481Z",
   "totals": {
-    "stars": 143,
-    "forks": 8,
+    "stars": 144,
+    "forks": 9,
     "repos": 58,
-    "followers": 59,
-    "last30": 6
+    "followers": 60,
+    "last30": 7
   },
   "bio": "CS grad (BSc + MSc) building practical web apps & tools. Languages, finance, and productivity — shipped with AI-assisted development",
   "growthSource": "daily-snapshots",
@@ -46,10 +46,10 @@
       "description": "3D version of HordeSurvival - You can play it in your browsers"
     },
     "tgexplorer": {
-      "stars": 12,
-      "forks": 1,
+      "stars": 13,
+      "forks": 2,
       "language": "HTML",
-      "pushedAt": "2026-12-25T01:19:17Z",
+      "pushedAt": "2026-12-25T18:43:12Z",
       "description": "A web app to explore public Telegram channels"
     },
     "speakai-coach": {
@@ -264,7 +264,7 @@
     },
     {
       "m": "2026-12-25",
-      "v": 143
+      "v": 144
     }
   ],
   "timeline": [
@@ -273,9 +273,27 @@
       "slug": null,
       "tag": "Live",
       "name": "VPN-Finder",
-      "at": "2026-12-25T05:02:03Z",
+      "at": "2026-12-25T14:27:23Z",
       "url": "https://mohsen-niksirat.github.io/VPN-Finder/",
       "body": "Telegram Mini App + Bot that browses the PublicVPNList catalog (API v1) by country and protocol (VLESS, Shadowsocks, VMess, OpenVPN, Hysteria2, Trojan)."
+    },
+    {
+      "repo": "CineScore",
+      "slug": null,
+      "tag": "Live",
+      "name": "CineScore",
+      "at": "2026-12-25T07:58:33Z",
+      "url": "https://mohsen-niksirat.github.io/CineScore/",
+      "body": "🎬 CineScore — Movie rating and scoring system"
+    },
+    {
+      "repo": "Profile",
+      "slug": null,
+      "tag": "Live",
+      "name": "Profile",
+      "at": "2026-12-25T06:22:44Z",
+      "url": "http://mohsen.loc.cc/",
+      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
     },
     {
       "repo": "nikan-runner",
@@ -305,15 +323,6 @@
       "body": "🤖 Turn RSS news feeds into AI-written Persian posts for your Telegram channel — auto/manual publishing, review queue, filters & digest."
     },
     {
-      "repo": "Profile",
-      "slug": null,
-      "tag": "Live",
-      "name": "Profile",
-      "at": "2026-12-24T18:54:27Z",
-      "url": "http://mohsen.loc.cc/",
-      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
-    },
-    {
       "repo": "city-wreck",
       "slug": null,
       "tag": "Live",
@@ -321,15 +330,6 @@
       "at": "2026-12-24T16:02:19Z",
       "url": "http://game.mohsen.loc.cc/",
       "body": ""
-    },
-    {
-      "repo": "CineScore",
-      "slug": null,
-      "tag": "Live",
-      "name": "CineScore",
-      "at": "2026-12-24T07:46:38Z",
-      "url": "https://mohsen-niksirat.github.io/CineScore/",
-      "body": "🎬 CineScore — Movie rating and scoring system"
     },
     {
       "repo": "Ravaan",
