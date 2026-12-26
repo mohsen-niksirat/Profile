@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-25T18:48:20.481Z",
+  "generatedAt": "2026-12-26T06:09:21.708Z",
   "totals": {
     "stars": 144,
     "forks": 9,
     "repos": 58,
-    "followers": 60,
+    "followers": 59,
     "last30": 7
   },
   "bio": "CS grad (BSc + MSc) building practical web apps & tools. Languages, finance, and productivity — shipped with AI-assisted development",
@@ -49,7 +49,7 @@
       "stars": 13,
       "forks": 2,
       "language": "HTML",
-      "pushedAt": "2026-12-25T18:43:12Z",
+      "pushedAt": "2026-12-26T01:10:06Z",
       "description": "A web app to explore public Telegram channels"
     },
     "speakai-coach": {
@@ -265,6 +265,10 @@
     {
       "m": "2026-12-25",
       "v": 144
+    },
+    {
+      "m": "2026-12-26",
+      "v": 144
     }
   ],
   "timeline": [
@@ -273,9 +277,27 @@
       "slug": null,
       "tag": "Live",
       "name": "VPN-Finder",
-      "at": "2026-12-25T14:27:23Z",
+      "at": "2026-12-26T04:46:18Z",
       "url": "https://mohsen-niksirat.github.io/VPN-Finder/",
       "body": "Telegram Mini App + Bot that browses the PublicVPNList catalog (API v1) by country and protocol (VLESS, Shadowsocks, VMess, OpenVPN, Hysteria2, Trojan)."
+    },
+    {
+      "repo": "nikan-runner",
+      "slug": null,
+      "tag": "Live",
+      "name": "nikan-runner",
+      "at": "2026-12-26T02:50:16Z",
+      "url": "https://nikan.mohsen.loc.cc/",
+      "body": ""
+    },
+    {
+      "repo": "Profile",
+      "slug": null,
+      "tag": "Live",
+      "name": "Profile",
+      "at": "2026-12-25T18:48:21Z",
+      "url": "http://mohsen.loc.cc/",
+      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
     },
     {
       "repo": "CineScore",
@@ -287,31 +309,13 @@
       "body": "🎬 CineScore — Movie rating and scoring system"
     },
     {
-      "repo": "Profile",
-      "slug": null,
-      "tag": "Live",
-      "name": "Profile",
-      "at": "2026-12-25T06:22:44Z",
-      "url": "http://mohsen.loc.cc/",
-      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
-    },
-    {
-      "repo": "nikan-runner",
-      "slug": null,
-      "tag": "Live",
-      "name": "nikan-runner",
-      "at": "2026-12-25T02:37:12Z",
-      "url": "https://nikan.mohsen.loc.cc/",
-      "body": ""
-    },
-    {
       "repo": "div-kosh",
       "slug": null,
       "tag": "Live",
       "name": "div-kosh",
       "at": "2026-12-25T00:01:29Z",
       "url": "https://mohsen-niksirat.github.io/div-kosh/",
-      "body": ""
+      "body": "بازی آرکید سبک Vampire Survivors: رستم در برابر موج دیوان شاهنامه. هر دست ۱۰ دقیقه، دیو سپید در دقیقه‌ی ۵ و اکوان دیو در دقیقه‌ی ۱۰. حرکت با یک انگشت یا WASD، شلیک خودکار، هر سطح‌گیری یک ارتقا، سکه‌ی هر دست برای ارتقای دائمی."
     },
     {
       "repo": "News-Channel-Bot",
@@ -328,8 +332,8 @@
       "tag": "Live",
       "name": "city-wreck",
       "at": "2026-12-24T16:02:19Z",
-      "url": "http://game.mohsen.loc.cc/",
-      "body": ""
+      "url": "https://game.mohsen.loc.cc/",
+      "body": "بازی چندنفره سه‌بعدی مسابقه‌ای و تخریب شهری با پشتیبانی از ۲ تا ۱۰۰ بازیکن، ساخت اتاق اختصاصی با کد دعوت، ۴ حالت بازی و سرور WebSocket مقیاس‌پذیر."
     },
     {
       "repo": "Ravaan",
