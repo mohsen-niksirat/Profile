@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T13:34:17.400Z",
+  "generatedAt": "2026-12-27T22:25:52.855Z",
   "totals": {
-    "stars": 145,
+    "stars": 146,
     "forks": 9,
     "repos": 58,
     "followers": 58,
-    "last30": 8
+    "last30": 9
   },
   "bio": "CS grad (BSc + MSc) building practical web apps & tools. Languages, finance, and productivity — shipped with AI-assisted development",
   "growthSource": "daily-snapshots",
@@ -49,11 +49,11 @@
       "stars": 14,
       "forks": 2,
       "language": "HTML",
-      "pushedAt": "2026-12-27T13:12:27Z",
+      "pushedAt": "2026-12-27T19:44:40Z",
       "description": "A web app to explore public Telegram channels"
     },
     "speakai-coach": {
-      "stars": 2,
+      "stars": 3,
       "forks": 1,
       "language": "TypeScript",
       "pushedAt": "2026-09-30T18:04:58Z",
@@ -272,7 +272,7 @@
     },
     {
       "m": "2026-12-27",
-      "v": 145
+      "v": 146
     }
   ],
   "timeline": [
@@ -281,9 +281,18 @@
       "slug": null,
       "tag": "Live",
       "name": "VPN-Finder",
-      "at": "2026-12-27T12:43:58Z",
+      "at": "2026-12-27T18:43:17Z",
       "url": "https://mohsen-niksirat.github.io/VPN-Finder/",
       "body": "Telegram Mini App + Bot that browses the PublicVPNList catalog (API v1) by country and protocol (VLESS, Shadowsocks, VMess, OpenVPN, Hysteria2, Trojan)."
+    },
+    {
+      "repo": "Profile",
+      "slug": null,
+      "tag": "Live",
+      "name": "Profile",
+      "at": "2026-12-27T13:34:18Z",
+      "url": "http://mohsen.loc.cc/",
+      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
     },
     {
       "repo": "CineScore",
@@ -293,15 +302,6 @@
       "at": "2026-12-27T07:40:16Z",
       "url": "https://mohsen-niksirat.github.io/CineScore/",
       "body": "🎬 CineScore — Movie rating and scoring system"
-    },
-    {
-      "repo": "Profile",
-      "slug": null,
-      "tag": "Live",
-      "name": "Profile",
-      "at": "2026-12-27T05:57:24Z",
-      "url": "http://mohsen.loc.cc/",
-      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
     },
     {
       "repo": "nikan-runner",
