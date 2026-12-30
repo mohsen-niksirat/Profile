@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T20:07:02.359Z",
+  "generatedAt": "2026-12-30T06:45:34.627Z",
   "totals": {
     "stars": 146,
     "forks": 9,
     "repos": 59,
     "followers": 60,
-    "last30": 9
+    "last30": 8
   },
   "bio": "CS grad (BSc + MSc) building practical web apps & tools. Languages, finance, and productivity — shipped with AI-assisted development",
   "growthSource": "daily-snapshots",
@@ -21,7 +21,7 @@
       "stars": 5,
       "forks": 0,
       "language": "JavaScript",
-      "pushedAt": "2026-11-07T19:43:56Z",
+      "pushedAt": "2026-12-30T00:23:42Z",
       "description": " 📚 Readner — Smart vocabulary learning with FSRS, PDF reader, spaced repetition, 13 languages. Single HTML file."
     },
     "aidahl": {
@@ -49,7 +49,7 @@
       "stars": 14,
       "forks": 2,
       "language": "HTML",
-      "pushedAt": "2026-12-29T17:15:05Z",
+      "pushedAt": "2026-12-30T06:18:38Z",
       "description": "A web app to explore public Telegram channels"
     },
     "speakai-coach": {
@@ -98,7 +98,7 @@
       "stars": 3,
       "forks": 0,
       "language": "Python",
-      "pushedAt": "2026-12-24T02:39:57Z",
+      "pushedAt": "2026-12-30T01:55:40Z",
       "description": "Ravaan (روان) — Windows typing assistant for bilingual Persian/English typists: layout conversion, smart ZWNJ, autocorrect, snippets, Jalali dates, and more."
     },
     "devcompass": {
@@ -281,17 +281,48 @@
     {
       "m": "2026-12-29",
       "v": 146
+    },
+    {
+      "m": "2026-12-30",
+      "v": 146
     }
   ],
   "timeline": [
+    {
+      "repo": "VPN-Finder",
+      "slug": null,
+      "tag": "Live",
+      "name": "VPN-Finder",
+      "at": "2026-12-30T05:08:19Z",
+      "url": "https://mohsen-niksirat.github.io/VPN-Finder/",
+      "body": "Telegram Mini App + Bot that browses the PublicVPNList catalog (API v1) by country and protocol (VLESS, Shadowsocks, VMess, OpenVPN, Hysteria2, Trojan)."
+    },
     {
       "repo": "div-kosh",
       "slug": null,
       "tag": "Live",
       "name": "div-kosh",
-      "at": "2026-12-29T20:03:33Z",
+      "at": "2026-12-30T04:06:29Z",
       "url": "https://divkosh.mohsen.loc.cc/",
       "body": "بازی آرکید سبک Vampire Survivors: رستم در برابر موج دیوان شاهنامه. هر دست ۱۰ دقیقه، دیو سپید در دقیقه‌ی ۵ و اکوان دیو در دقیقه‌ی ۱۰. حرکت با یک انگشت یا WASD، شلیک خودکار، هر سطح‌گیری یک ارتقا، سکه‌ی هر دست برای ارتقای دائمی."
+    },
+    {
+      "repo": "Leitner-Pro-Max",
+      "slug": "leitner-pro-max",
+      "tag": "Live",
+      "name": "Leitner-Pro-Max",
+      "at": "2026-12-30T00:23:42Z",
+      "url": "https://mohsen-niksirat.github.io/Leitner-Pro-Max/",
+      "body": "Smart vocabulary learning suite combining the modern FSRS spaced-repetition scheduler, an integrated PDF reader for click-to-card extraction, interactive WordWeb semantic graphs, 4,500+ CEFR (A1–C2) words, and support for 13 languages in an offline-first PWA — plus a native Kotlin + Jetpack Compose Android app (ReadNer)."
+    },
+    {
+      "repo": "Profile",
+      "slug": null,
+      "tag": "Live",
+      "name": "Profile",
+      "at": "2026-12-29T20:07:03Z",
+      "url": "http://mohsen.loc.cc/",
+      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
     },
     {
       "repo": "LastSignal",
@@ -303,15 +334,6 @@
       "body": ""
     },
     {
-      "repo": "VPN-Finder",
-      "slug": null,
-      "tag": "Live",
-      "name": "VPN-Finder",
-      "at": "2026-12-29T19:27:18Z",
-      "url": "https://mohsen-niksirat.github.io/VPN-Finder/",
-      "body": "Telegram Mini App + Bot that browses the PublicVPNList catalog (API v1) by country and protocol (VLESS, Shadowsocks, VMess, OpenVPN, Hysteria2, Trojan)."
-    },
-    {
       "repo": "CineScore",
       "slug": null,
       "tag": "Live",
@@ -319,15 +341,6 @@
       "at": "2026-12-29T08:44:47Z",
       "url": "https://mohsen-niksirat.github.io/CineScore/",
       "body": "🎬 CineScore — Movie rating and scoring system"
-    },
-    {
-      "repo": "Profile",
-      "slug": null,
-      "tag": "Live",
-      "name": "Profile",
-      "at": "2026-12-29T07:20:44Z",
-      "url": "http://mohsen.loc.cc/",
-      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
     },
     {
       "repo": "nikan-runner",
@@ -598,15 +611,6 @@
       "at": "2026-11-12T08:24:08Z",
       "url": "https://github.com/mohsen-niksirat/Playlist_podcast_bot",
       "body": "ربات سرورلس تلگرام آرشیو پادکست پلی‌لیست (Playlist Podcast Bot)"
-    },
-    {
-      "repo": "Leitner-Pro-Max",
-      "slug": "leitner-pro-max",
-      "tag": "Live",
-      "name": "Leitner-Pro-Max",
-      "at": "2026-11-07T19:43:56Z",
-      "url": "https://mohsen-niksirat.github.io/Leitner-Pro-Max/",
-      "body": "Smart vocabulary learning suite combining the modern FSRS spaced-repetition scheduler, an integrated PDF reader for click-to-card extraction, interactive WordWeb semantic graphs, 4,500+ CEFR (A1–C2) words, and support for 13 languages in an offline-first PWA — plus a native Kotlin + Jetpack Compose Android app (ReadNer)."
     },
     {
       "repo": "CodeVis",
