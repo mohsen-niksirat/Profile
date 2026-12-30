@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:45:34.627Z",
+  "generatedAt": "2026-12-30T19:41:11.132Z",
   "totals": {
     "stars": 146,
     "forks": 9,
@@ -49,7 +49,7 @@
       "stars": 14,
       "forks": 2,
       "language": "HTML",
-      "pushedAt": "2026-12-30T06:18:38Z",
+      "pushedAt": "2026-12-30T16:59:35Z",
       "description": "A web app to explore public Telegram channels"
     },
     "speakai-coach": {
@@ -289,22 +289,49 @@
   ],
   "timeline": [
     {
-      "repo": "VPN-Finder",
-      "slug": null,
-      "tag": "Live",
-      "name": "VPN-Finder",
-      "at": "2026-12-30T05:08:19Z",
-      "url": "https://mohsen-niksirat.github.io/VPN-Finder/",
-      "body": "Telegram Mini App + Bot that browses the PublicVPNList catalog (API v1) by country and protocol (VLESS, Shadowsocks, VMess, OpenVPN, Hysteria2, Trojan)."
-    },
-    {
       "repo": "div-kosh",
       "slug": null,
       "tag": "Live",
       "name": "div-kosh",
-      "at": "2026-12-30T04:06:29Z",
+      "at": "2026-12-30T19:20:58Z",
       "url": "https://divkosh.mohsen.loc.cc/",
       "body": "بازی آرکید سبک Vampire Survivors: رستم در برابر موج دیوان شاهنامه. هر دست ۱۰ دقیقه، دیو سپید در دقیقه‌ی ۵ و اکوان دیو در دقیقه‌ی ۱۰. حرکت با یک انگشت یا WASD، شلیک خودکار، هر سطح‌گیری یک ارتقا، سکه‌ی هر دست برای ارتقای دائمی."
+    },
+    {
+      "repo": "News-Channel-Bot",
+      "slug": null,
+      "tag": "Live",
+      "name": "News-Channel-Bot",
+      "at": "2026-12-30T16:45:34Z",
+      "url": "https://mohsen-niksirat.github.io/News-Channel-Bot/",
+      "body": "🤖 Turn RSS news feeds into AI-written Persian posts for your Telegram channel — auto/manual publishing, review queue, filters & digest."
+    },
+    {
+      "repo": "VPN-Finder",
+      "slug": null,
+      "tag": "Live",
+      "name": "VPN-Finder",
+      "at": "2026-12-30T13:44:07Z",
+      "url": "https://mohsen-niksirat.github.io/VPN-Finder/",
+      "body": "Telegram Mini App + Bot that browses the PublicVPNList catalog (API v1) by country and protocol (VLESS, Shadowsocks, VMess, OpenVPN, Hysteria2, Trojan)."
+    },
+    {
+      "repo": "CineScore",
+      "slug": null,
+      "tag": "Live",
+      "name": "CineScore",
+      "at": "2026-12-30T08:24:47Z",
+      "url": "https://mohsen-niksirat.github.io/CineScore/",
+      "body": "🎬 CineScore — Movie rating and scoring system"
+    },
+    {
+      "repo": "Profile",
+      "slug": null,
+      "tag": "Live",
+      "name": "Profile",
+      "at": "2026-12-30T06:45:35Z",
+      "url": "http://mohsen.loc.cc/",
+      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
     },
     {
       "repo": "Leitner-Pro-Max",
@@ -316,15 +343,6 @@
       "body": "Smart vocabulary learning suite combining the modern FSRS spaced-repetition scheduler, an integrated PDF reader for click-to-card extraction, interactive WordWeb semantic graphs, 4,500+ CEFR (A1–C2) words, and support for 13 languages in an offline-first PWA — plus a native Kotlin + Jetpack Compose Android app (ReadNer)."
     },
     {
-      "repo": "Profile",
-      "slug": null,
-      "tag": "Live",
-      "name": "Profile",
-      "at": "2026-12-29T20:07:03Z",
-      "url": "http://mohsen.loc.cc/",
-      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
-    },
-    {
       "repo": "LastSignal",
       "slug": null,
       "tag": "Live",
@@ -334,15 +352,6 @@
       "body": ""
     },
     {
-      "repo": "CineScore",
-      "slug": null,
-      "tag": "Live",
-      "name": "CineScore",
-      "at": "2026-12-29T08:44:47Z",
-      "url": "https://mohsen-niksirat.github.io/CineScore/",
-      "body": "🎬 CineScore — Movie rating and scoring system"
-    },
-    {
       "repo": "nikan-runner",
       "slug": null,
       "tag": "Live",
@@ -350,15 +359,6 @@
       "at": "2026-12-28T15:40:06Z",
       "url": "https://nikan.mohsen.loc.cc/",
       "body": ""
-    },
-    {
-      "repo": "News-Channel-Bot",
-      "slug": null,
-      "tag": "Live",
-      "name": "News-Channel-Bot",
-      "at": "2026-12-24T19:09:57Z",
-      "url": "https://mohsen-niksirat.github.io/News-Channel-Bot/",
-      "body": "🤖 Turn RSS news feeds into AI-written Persian posts for your Telegram channel — auto/manual publishing, review queue, filters & digest."
     },
     {
       "repo": "city-wreck",
