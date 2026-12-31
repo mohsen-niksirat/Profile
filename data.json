@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T06:43:45.700Z",
+  "generatedAt": "2026-12-31T19:57:35.931Z",
   "totals": {
-    "stars": 146,
+    "stars": 147,
     "forks": 8,
     "repos": 59,
     "followers": 60,
-    "last30": 8
+    "last30": 9
   },
   "bio": "CS grad (BSc + MSc) building practical web apps & tools. Languages, finance, and productivity — shipped with AI-assisted development",
   "growthSource": "daily-snapshots",
@@ -46,10 +46,10 @@
       "description": "3D version of HordeSurvival - You can play it in your browsers"
     },
     "tgexplorer": {
-      "stars": 14,
+      "stars": 15,
       "forks": 1,
       "language": "HTML",
-      "pushedAt": "2026-12-31T06:15:37Z",
+      "pushedAt": "2026-12-31T14:35:03Z",
       "description": "A web app to explore public Telegram channels"
     },
     "speakai-coach": {
@@ -288,7 +288,7 @@
     },
     {
       "m": "2026-12-31",
-      "v": 146
+      "v": 147
     }
   ],
   "timeline": [
@@ -297,9 +297,27 @@
       "slug": null,
       "tag": "Live",
       "name": "VPN-Finder",
-      "at": "2026-12-31T02:11:49Z",
+      "at": "2026-12-31T19:41:52Z",
       "url": "https://mohsen-niksirat.github.io/VPN-Finder/",
       "body": "Telegram Mini App + Bot that browses the PublicVPNList catalog (API v1) by country and protocol (VLESS, Shadowsocks, VMess, OpenVPN, Hysteria2, Trojan)."
+    },
+    {
+      "repo": "CineScore",
+      "slug": null,
+      "tag": "Live",
+      "name": "CineScore",
+      "at": "2026-12-31T08:27:39Z",
+      "url": "https://mohsen-niksirat.github.io/CineScore/",
+      "body": "🎬 CineScore — Movie rating and scoring system"
+    },
+    {
+      "repo": "Profile",
+      "slug": null,
+      "tag": "Live",
+      "name": "Profile",
+      "at": "2026-12-31T06:43:46Z",
+      "url": "http://mohsen.loc.cc/",
+      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
     },
     {
       "repo": "div-kosh",
@@ -311,15 +329,6 @@
       "body": "بازی آرکید سبک Vampire Survivors: رستم در برابر موج دیوان شاهنامه. هر دست ۱۰ دقیقه، دیو سپید در دقیقه‌ی ۵ و اکوان دیو در دقیقه‌ی ۱۰. حرکت با یک انگشت یا WASD، شلیک خودکار، هر سطح‌گیری یک ارتقا، سکه‌ی هر دست برای ارتقای دائمی."
     },
     {
-      "repo": "Profile",
-      "slug": null,
-      "tag": "Live",
-      "name": "Profile",
-      "at": "2026-12-30T19:41:12Z",
-      "url": "http://mohsen.loc.cc/",
-      "body": "Mohsen Niksirat · محسن نیک‌سیرت — macOS / iOS Portfolio OS"
-    },
-    {
       "repo": "News-Channel-Bot",
       "slug": null,
       "tag": "Live",
@@ -327,15 +336,6 @@
       "at": "2026-12-30T16:45:34Z",
       "url": "https://mohsen-niksirat.github.io/News-Channel-Bot/",
       "body": "🤖 Turn RSS news feeds into AI-written Persian posts for your Telegram channel — auto/manual publishing, review queue, filters & digest."
-    },
-    {
-      "repo": "CineScore",
-      "slug": null,
-      "tag": "Live",
-      "name": "CineScore",
-      "at": "2026-12-30T08:24:47Z",
-      "url": "https://mohsen-niksirat.github.io/CineScore/",
-      "body": "🎬 CineScore — Movie rating and scoring system"
     },
     {
       "repo": "Leitner-Pro-Max",
